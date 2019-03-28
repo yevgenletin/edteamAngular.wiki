@@ -19,6 +19,7 @@
     <input matInput type="text" placeholder="Nombre">
   </mat-form-field>
 </div>`
+```
 4.Dbemos de importar MatInputModule en el archivo material.module
 
 ## Prefijos y sufijos
